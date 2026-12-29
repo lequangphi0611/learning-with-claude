@@ -1,0 +1,11 @@
+{
+  "currentStory": null,
+  "concepts": {
+    "c01": {
+      "status": "new",
+      "hintLevel": 0,
+      "gaveUp": false,
+      "evidence": { "code": null, "explain": null, "variant": null }
+    }
+  }
+}

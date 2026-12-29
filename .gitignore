@@ -1,0 +1,7 @@
+# Mỗi khóa là một git repo riêng
+courses/*
+!courses/.gitkeep
+
+# Dữ liệu cá nhân
+learner.md
+.claude/settings.local.json

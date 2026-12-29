@@ -1,0 +1,9 @@
+{
+  "slug": "{{slug}}",
+  "title": "{{Tên khóa}}",
+  "goal": "{{Học xong tự làm được việc gì}}",
+  "status": "setup",
+  "learnerRole": "{{Vai trò của người học}}",
+  "claudeRoles": ["{{Vai trò Claude đóng}}"],
+  "learnerZone": ["app/{{thư mục người học tự code}}/**"]
+}
