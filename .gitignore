@@ -3,5 +3,5 @@ courses/*
 !courses/.gitkeep
 
 # Dữ liệu cá nhân
-learner.md
+/learner.md
 .claude/settings.local.json

@@ -7,8 +7,8 @@ Cần Claude Code và Node.js 18 trở lên. Không phải cài thêm gói nào.
 ## Bắt đầu
 
 ```bash
-cd learning-lab
-git init        # lần đầu
+git clone https://github.com/lequangphi0611/learning-with-claude.git
+cd learning-with-claude
 claude          # luôn mở ở thư mục này, không mở trong courses/<slug>
 ```
 
